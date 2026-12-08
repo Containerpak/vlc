@@ -4,7 +4,7 @@
   "name": "VLC",
   "description": "Play video, audio and network streams.",
   "version": "3.0.23",
-  "image": "ghcr.io/containerpak/vlc@sha256:b44891f6b7ff89a0dd22459dc0c92111275bc83be410fdce1639ddec40b07f8b",
+  "image": "ghcr.io/containerpak/vlc@sha256:4b26734bfe354cc15c9e661249c601c7752a3a3922a89abe6def46dccd438ba2",
   "binaries": [
     "/usr/bin/vlc"
   ],
